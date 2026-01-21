@@ -129,7 +129,7 @@ http://localhost:5173/api/auth/callback/{provider}
 ## 部署
 
 
-[![Deploy with EdgeOne Pages](https://cdnstatic.tencentcs.com/edgeone/pages/deploy.svg)](https://edgeone.ai/pages/new?from=github&template=sveltekit-better-auth-template)
+[![Deploy with EdgeOne Pages](https://cdnstatic.tencentcs.com/edgeone/pages/deploy.svg)](https://console.cloud.tencent.com/edgeone/pages/new?template=sveltekit-better-auth-template)
 
 ## 许可证
 
